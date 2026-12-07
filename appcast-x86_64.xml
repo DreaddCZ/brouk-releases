@@ -3,6 +3,16 @@
   <channel>
     <title>Brouk</title>
     <item>
+      <title>Version 0.7.2</title>
+      <pubDate>Mon, 07 Dec 2026 21:48:21 GMT</pubDate>
+      <sparkle:version>0.7.2</sparkle:version>
+      <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/DreaddCZ/brouk-releases/releases/tag/v0.7.2</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>Changed</h3><ul><li>Updated the web engine to Chromium 158.0.8127.108, which includes the latest security and stability fixes.</li></ul>]]></description>
+      <enclosure url="https://github.com/DreaddCZ/brouk-releases/releases/download/v0.7.2/Brouk-0.7.2-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="hlTuOkA+L6IedTqbpfsHTFO5jBFFHPQwxGci8YDQ3QQmoHQG+VHlL1baHkgtKBkce/aq4AfUMrJ/8r3jRodmCw==" length="143495999" />
+    </item>
+    <item>
       <title>Version 0.7.1</title>
       <pubDate>Thu, 26 Nov 2026 12:51:33 GMT</pubDate>
       <sparkle:version>0.7.1</sparkle:version>
