@@ -3,6 +3,17 @@
   <channel>
     <title>Brouk</title>
     <item>
+      <title>Version 0.8.0</title>
+      <pubDate>Wed, 16 Dec 2026 16:59:25 GMT</pubDate>
+      <sparkle:version>0.8.0</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:fullReleaseNotesLink>https://github.com/DreaddCZ/brouk-releases/releases/tag/v0.8.0</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>New</h3><ul><li>Each profile can have its own proxy: system settings, no proxy, auto-detect, manual (HTTP, HTTPS or SOCKS v5) or a PAC file. When you set a proxy, Brouk never falls back to a direct connection.</li><li>A profile can connect through an SSH tunnel, which Brouk starts, reconnects and stops for you. A dot on the profile&#x27;s group label shows the tunnel&#x27;s state, and its menu lets you connect, disconnect and see the log. Questions from SSH, such as a password, open in the profile&#x27;s window and your answers are never stored.</li><li>If a proxy or SSH tunnel cannot be reached, a new error page tells you which one and confirms that nothing was sent directly. You can try again, connect or open the log from there.</li><li>Brouk can remember proxy sign-ins in your system&#x27;s secure password storage.</li><li>The site info now shows which proxy a page uses.</li></ul><h3>Fixed</h3><ul><li>PDF files open again instead of showing an empty page.</li><li>Bitwarden: if you are no longer signed in, the unlock dialog now shows the steps to sign in again.</li><li>Bitwarden: the unlock drop-down no longer appears after you leave the field or page, or stays on screen after its tab is closed, moved or hidden.</li><li>Bitwarden: if the Bitwarden command-line tool crashes, you now see the actual error instead of just a version number.</li></ul>]]></description>
+      <enclosure url="https://github.com/DreaddCZ/brouk-releases/releases/download/v0.8.0/Brouk-0.8.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="xqJJtHKK5bbmS5XjWtvalrnsaADAvsK3NLAAUq18bisNZlybn7WWDlZYGFfKtzV4VVEvZktRsO8FbN+G7FslBQ==" length="125341002" />
+    </item>
+    <item>
       <title>Version 0.7.2</title>
       <pubDate>Mon, 07 Dec 2026 21:48:20 GMT</pubDate>
       <sparkle:version>0.7.2</sparkle:version>
