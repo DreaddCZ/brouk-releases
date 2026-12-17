@@ -3,6 +3,16 @@
   <channel>
     <title>Brouk</title>
     <item>
+      <title>Version 0.8.1</title>
+      <pubDate>Thu, 17 Dec 2026 22:02:53 GMT</pubDate>
+      <sparkle:version>0.8.1</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/DreaddCZ/brouk-releases/releases/tag/v0.8.1</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>New</h3><ul><li>Search your settings: a new <b>Search settings</b> field above the topics lists every matching setting under its topic, so you can find a setting without knowing where it is.</li></ul><h3>Fixed</h3><ul><li>With many profiles, some seemed to be missing in Settings because their tabs wrapped onto a second row. Settings now shows a <b>Profile</b> menu when the tabs do not fit on one row.</li></ul>]]></description>
+      <enclosure url="https://github.com/DreaddCZ/brouk-releases/releases/download/v0.8.1/Brouk-0.8.1-arm64.dmg" type="application/octet-stream" sparkle:edSignature="3H1TQCyJfyhLLcJPxapvAr0erGxqNe8Qu936IYJnpfC50Ryo20LpMQsPWl+mzn53UIsJx6GpSkZXyhc3fucNAg==" length="125283827" />
+    </item>
+    <item>
       <title>Version 0.8.0</title>
       <pubDate>Wed, 16 Dec 2026 16:59:25 GMT</pubDate>
       <sparkle:version>0.8.0</sparkle:version>
