@@ -3,6 +3,16 @@
   <channel>
     <title>Brouk</title>
     <item>
+      <title>Version 0.8.2</title>
+      <pubDate>Sun, 27 Dec 2026 13:11:28 GMT</pubDate>
+      <sparkle:version>0.8.2</sparkle:version>
+      <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/DreaddCZ/brouk-releases/releases/tag/v0.8.2</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>Changed</h3><ul><li>SSH tunnels accept only plain host names as jump hosts, for better security.</li><li>Your own SSH options now take priority over Brouk&#x27;s defaults.</li></ul><h3>Fixed</h3><ul><li>A tab can be closed again after you cancel &quot;Leave site?&quot;. Cancelling also properly stops quitting the browser or restarting for an update.</li><li>Brouk no longer overwrites a settings, link routing or request rules file that contains a YAML error, so your settings are not lost.</li><li>Copied passwords stay out of clipboard histories on macOS. On Windows, copied links are no longer treated as secret.</li><li>The key icon no longer shows an empty save password prompt after you have answered it.</li><li>Fixed a possible crash when filling in a form on pages that remove part of themselves during filling.</li><li>Bitwarden: an open vault stays open after a mistyped password, and the Bitwarden CLI now runs with the correct PATH on Windows.</li><li>Windows: Copy Image now works, and you can leave a page that is paused.</li><li>Windows: waiting for an SSH tunnel no longer freezes the browser.</li><li>Windows: SSH tunnels and data import no longer crash when your user folder name contains special characters.</li><li>New tabs stay in the profile group of the tab that opened them.</li><li>The blocked popup notice appears only when a popup was really blocked.</li><li>A download whose first save to the history failed is now saved on the next update.</li><li>Long text with accented letters or emoji is shortened correctly and no longer disappears on macOS, including in autofill labels.</li><li>Developer tools now recognise the system you are using.</li></ul>]]></description>
+      <enclosure url="https://github.com/DreaddCZ/brouk-releases/releases/download/v0.8.2/Brouk-0.8.2-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="i6vlMYYnM0/LCz02NVM0YZbtJZRa7zDaVgD08AKv9hyFtIn84Nuz4pfIlpmjppoGIZdcPcngiM/McJQsJteoAg==" length="143688943" />
+    </item>
+    <item>
       <title>Version 0.8.1</title>
       <pubDate>Thu, 17 Dec 2026 22:02:54 GMT</pubDate>
       <sparkle:version>0.8.1</sparkle:version>
