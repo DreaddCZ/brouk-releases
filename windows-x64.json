@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "version": "0.9.0",
+      "channel": "stable",
+      "url": "https://github.com/DreaddCZ/brouk-releases/releases/download/v0.9.0/Brouk-0.9.0-setup.exe",
+      "size": 148892426,
+      "ed_signature": "7NE2QZujusf/bgqQPzndM+P7LfG4lKVneHKkKHmzUfhz3baNm0dTiyU3IGES9EgYtL/6XitNTmURmQ8htPq6BQ==",
+      "notes_url": "https://github.com/DreaddCZ/brouk-releases/releases/tag/v0.9.0"
+    },
+    {
       "version": "0.8.2",
       "channel": "stable",
       "url": "https://github.com/DreaddCZ/brouk-releases/releases/download/v0.8.2/Brouk-0.8.2-setup.exe",
