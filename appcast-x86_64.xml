@@ -3,6 +3,16 @@
   <channel>
     <title>Brouk</title>
     <item>
+      <title>Version 0.9.0</title>
+      <pubDate>Wed, 30 Dec 2026 16:56:58 GMT</pubDate>
+      <sparkle:version>0.9.0</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/DreaddCZ/brouk-releases/releases/tag/v0.9.0</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>New</h3><ul><li>The Postman export can now include responses as examples. Choose no responses, their structure only, or full responses with known secrets hidden.</li></ul><h3>Fixed</h3><ul><li>The Postman export now also replaces secrets in request addresses and bodies with variables. Before, only secret headers were replaced, so tokens in addresses and passwords in bodies could end up in the exported file.</li></ul>]]></description>
+      <enclosure url="https://github.com/DreaddCZ/brouk-releases/releases/download/v0.9.0/Brouk-0.9.0-x86_64.dmg" type="application/octet-stream" sparkle:edSignature="RNc2GFY6jI0/UzkWZ9MKj/goW5SHhlnZqgUcpJn9NQWqL8sLPDf8JOPozu5N9QVGacAwDri5WYBgInlhsx3wCA==" length="143626477" />
+    </item>
+    <item>
       <title>Version 0.8.2</title>
       <pubDate>Sun, 27 Dec 2026 13:11:28 GMT</pubDate>
       <sparkle:version>0.8.2</sparkle:version>
